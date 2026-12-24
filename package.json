@@ -1,6 +1,6 @@
 {
   "name": "@uilo/cli-i18n",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Uilo CLI 环境多语言适配：locale 解析、语言包加载与输出",
   "repository": {
     "type": "git",
@@ -17,7 +17,7 @@
     "src"
   ],
   "dependencies": {
-    "@uilo/i18n": "^0.1.4"
+    "@uilo/i18n": "^1.0.0"
   },
   "scripts": {
     "lint": "eslint .",
@@ -29,9 +29,9 @@
     "ci": "uilo-ci"
   },
   "devDependencies": {
-    "@uilo/cli-ci": "^0.1.0",
-    "@uilo/cli-agents-md": "^0.4.3",
-    "@uilo/config": "^0.2.21",
+    "@uilo/cli-ci": "^1.0.0",
+    "@uilo/cli-agents-md": "^1.0.0",
+    "@uilo/config": "^1.0.0",
     "eslint": "^9.17.0",
     "prettier": "^3.9.10"
   },
@@ -41,6 +41,7 @@
   "packageManager": "pnpm@9.15.0",
   "prettier": "@uilo/config/prettier",
   "publishConfig": {
-    "access": "restricted"
-  }
+    "access": "public"
+  },
+  "license": "MIT"
 }

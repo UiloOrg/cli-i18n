@@ -22,7 +22,6 @@ export default defineUiloConfig({
       siteId: 'cli',
       sitePath: 'packages/cli-i18n',
       category: { 'zh-CN': '测试与运行时', 'en-US': 'Testing & Runtime' },
-      since: '0.1.0',
     },
   },
 });

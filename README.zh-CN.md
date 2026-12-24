@@ -7,7 +7,6 @@
 **何时使用**：编写需要多语言输出的命令行工具时使用。
 
 - 分类：测试与运行时
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/cli-i18n](https://github.com/UiloOrg/cli-i18n)
 - 文档：[uiloorg.github.io/cli/zh-CN/packages/cli-i18n](https://uiloorg.github.io/cli/zh-CN/packages/cli-i18n)
 

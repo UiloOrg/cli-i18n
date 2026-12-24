@@ -7,7 +7,6 @@ Adds --lang, environment-variable and local bundle support to CLI tools on top o
 **When to use**：Use when building CLI tools that need localized output.
 
 - Category: Testing & Runtime
-- Since: 0.1.0
 - Repository: [UiloOrg/cli-i18n](https://github.com/UiloOrg/cli-i18n)
 - Documentation: [uiloorg.github.io/cli/packages/cli-i18n](https://uiloorg.github.io/cli/packages/cli-i18n)
 
