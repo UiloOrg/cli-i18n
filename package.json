@@ -1,6 +1,6 @@
 {
   "name": "@uilo/cli-i18n",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uilo CLI i18n adapter: locale resolution, catalog loading and output",
   "repository": {
     "type": "git",
@@ -25,7 +25,6 @@
     "format:check": "prettier --check .",
     "test": "node --test tests/*.test.mjs",
     "test:rules": "uilo-agents-md check",
-    "postinstall": "uilo-agents-md build",
     "ci": "uilo-ci"
   },
   "devDependencies": {
