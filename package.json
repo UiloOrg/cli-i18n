@@ -1,7 +1,7 @@
 {
   "name": "@uilo/cli-i18n",
   "version": "1.0.0",
-  "description": "Uilo CLI 环境多语言适配：locale 解析、语言包加载与输出",
+  "description": "Uilo CLI i18n adapter: locale resolution, catalog loading and output",
   "repository": {
     "type": "git",
     "url": "https://github.com/UiloOrg/cli-i18n.git"

@@ -4,7 +4,7 @@ English | [简体中文](https://github.com/UiloOrg/cli-i18n/blob/main/README.zh
 
 Adds --lang, environment-variable and local bundle support to CLI tools on top of the @uilo/i18n core.
 
-**When to use**：Use when building CLI tools that need localized output.
+**When to use**: Use when building CLI tools that need localized output.
 
 - Category: Testing & Runtime
 - Repository: [UiloOrg/cli-i18n](https://github.com/UiloOrg/cli-i18n)
@@ -50,7 +50,7 @@ resolveCliLocale(options?: {
 | ---------- | ----------------------------------------------------------------------------------------------------------------------- | ------- | ----------- |
 | `options?` | `{   argv?: string[];   env?: Record<string, string \| undefined>;   available?: string[];   defaultLocale?: string; }` | —       | —           |
 
-**Returns**：`string`
+**Returns**: `string`
 
 #### `resolveCliI18nConfig`
 
@@ -62,7 +62,7 @@ resolveCliI18nConfig(config?: CliI18nConfig): ResolvedCliI18nConfig
 | --------- | --------------- | ------- | ----------- |
 | `config?` | `CliI18nConfig` | —       | —           |
 
-**Returns**：`ResolvedCliI18nConfig`
+**Returns**: `ResolvedCliI18nConfig`
 
 #### `createCliI18n`
 
@@ -74,7 +74,7 @@ createCliI18n(options: CliI18nOptions): CliI18n
 | --------- | ---------------- | ------- | ----------- |
 | `options` | `CliI18nOptions` | —       | —           |
 
-**Returns**：`CliI18n`
+**Returns**: `CliI18n`
 
 #### `pickCliText`
 
@@ -88,7 +88,7 @@ pickCliText(value: CliText | undefined, locale: string, fallback?: string): stri
 | `locale`    | `string`               | —       | —           |
 | `fallback?` | `string`               | —       | —           |
 
-**Returns**：`string`
+**Returns**: `string`
 
 #### `createCliReporter`
 
@@ -100,7 +100,7 @@ createCliReporter(options: CliReporterOptions): CliReporter
 | --------- | -------------------- | ------- | ----------- |
 | `options` | `CliReporterOptions` | —       | —           |
 
-**Returns**：`CliReporter`
+**Returns**: `CliReporter`
 
 #### `loadCliMessages`
 
@@ -113,7 +113,7 @@ loadCliMessages(dirs: string[], locales?: string[]): Record<string, MessageTree>
 | `dirs`     | `string[]` | —       | —           |
 | `locales?` | `string[]` | —       | —           |
 
-**Returns**：`Record<string, MessageTree>`
+**Returns**: `Record<string, MessageTree>`
 
 ### Variables
 
