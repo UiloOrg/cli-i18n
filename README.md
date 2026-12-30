@@ -128,7 +128,7 @@ loadCliMessages(dirs: string[], locales?: string[]): Record<string, MessageTree>
 #### `CliText`
 
 ```ts
-string | (Record<string, string | undefined>);
+string | Record<string, string | undefined>;
 ```
 
 #### `CliI18nConfig`
