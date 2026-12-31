@@ -4,7 +4,9 @@ export const CLI_SOURCE_LOCALE: string;
 export const CLI_DEFAULT_LOCALE: string;
 export const CLI_LOCALES: string[];
 
-export type CliText = string | Record<string, string | undefined>;
+type CliTextMap = Record<string, string | undefined>;
+
+export type CliText = string | CliTextMap;
 
 export interface CliI18nConfig {
   source?: string;
